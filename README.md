@@ -4,9 +4,9 @@
 
 ![GameTodo 主窗口示例，左侧为日常，右侧为周常次数和潜水艇归航时间](images/main.png)
 
-**Windows 10 / 11 · 中文界面 · 本地存档 · v1.0.0**
+**Windows 10 / 11 · 中文界面 · 本地存档 · v1.0.1**
 
-**[下载 Windows 安装包](https://github.com/May7th2U/GameTodo/releases/download/v1.0.0/GameTodo-Setup-1.0.0.exe)** · [查看最新发布页](https://github.com/May7th2U/GameTodo/releases/latest)
+**[下载 Windows 安装包](https://github.com/May7th2U/GameTodo/releases/download/v1.0.1/GameTodo-Setup-1.0.1.exe)** · [查看最新发布页](https://github.com/May7th2U/GameTodo/releases/latest)
 
 第一次打开时列表为空，可按自己玩的游戏和区服添加项目。截图中的游戏仅用于演示。发现新版时，点击一次确认即可下载、验证并安装补丁，完成后自动重新打开。
 
