@@ -4,13 +4,19 @@
 
 ![GameTodo 主窗口示例，左侧为日常，右侧为周常次数和潜水艇归航时间](images/main.png)
 
-**Windows 10 / 11 · 中文界面 · 本地存档 · v1.0.1**
+**Windows 10 / 11 · 中文界面 · 本地存档 · v1.0.2**
 
-**[下载 Windows 安装包](https://github.com/May7th2U/GameTodo/releases/download/v1.0.1/GameTodo-Setup-1.0.1.exe)** · [查看最新发布页](https://github.com/May7th2U/GameTodo/releases/latest)
+**[下载 Windows 安装包](https://github.com/May7th2U/GameTodo/releases/download/v1.0.2/GameTodo-Setup-1.0.2.exe)** · [查看最新发布页](https://github.com/May7th2U/GameTodo/releases/latest)
 
 第一次打开时列表为空，可按自己玩的游戏和区服添加项目。截图中的游戏仅用于演示。发现新版时，点击一次确认即可下载、验证并安装补丁，完成后自动重新打开。
 
 [安装与使用说明](GUIDE.md) · [更新记录](CHANGELOG.md) · [游戏图标来源](ICONS.md)
+
+## v1.0.2 有哪些变化
+
+右侧空着的行，现在点任意位置都能勾选日常。横线下方是已完成的日常，右侧周常仍可单独操作。升级后会显示一次本次变化，之后可从 **全局设置 → 更新记录** 查看所有版本。
+
+![v1.0.2 更新提示和列表调整前后对比](images/updated.png)
 
 ## 日常怎么用
 
