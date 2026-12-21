@@ -4,23 +4,21 @@
 
 ![GameTodo 主窗口示例，左侧为日常，右侧为周常次数和潜水艇归航时间](images/main.png)
 
-**Windows 10 / 11 · 中文界面 · 本地存档 · v1.0.3**
+**Windows 10 / 11 · 中文界面 · 本地存档 · v1.0.4**
 
-**[下载 Windows 安装包](https://github.com/May7th2U/GameTodo/releases/download/v1.0.3/GameTodo-Setup-1.0.3.exe)** · [查看最新发布页](https://github.com/May7th2U/GameTodo/releases/latest)
+**[下载 Windows 安装包](https://github.com/May7th2U/GameTodo/releases/download/v1.0.4/GameTodo-Setup-1.0.4.exe)** · [查看最新发布页](https://github.com/May7th2U/GameTodo/releases/latest)
 
 第一次打开时列表为空，可按自己玩的游戏和区服添加项目。截图中的游戏仅用于演示。发现新版时，点击一次确认即可下载、验证并安装补丁，完成后自动重新打开。
 
 [安装与使用说明](GUIDE.md) · [更新记录](CHANGELOG.md) · [游戏图标来源](ICONS.md)
 
-## v1.0.3 有哪些变化
+## v1.0.4 有哪些变化
 
-**鼠标移到哪一块，亮起的区域就能点击。** 原神的日常一直延伸到「征讨领域」前。崩坏之塔右边没有周本，点到行尾也能勾选周常。
+**一键置顶。** 点右上角齿轮旁的图钉，就能让清单留在其他窗口上方。实心表示已置顶，空心表示未置顶。设置会自动保存。
 
-![崩坏之塔悬停时，周常区域一直高亮到行尾](images/tower.png)
+**跨版本更新只弹一次。** 即使还在用 v1.0.0，也可以直接升级到 v1.0.4。新版说明默认展开，点下方的版本标题就能看中间几版改了什么。
 
-**查旧日志时，以所查的日期或周期为准。** 例如查看 12 月 20 日的日常，`-1日 23:39:46` 表示实际完成于 12 月 19 日晚。周常和月度兑换也用正负号标记跨周期记录。
-
-![v1.0.3 更新提示，原神点击范围与跨日时间调整前后对比](images/updated.png)
+![从 v1.0.0 直升 v1.0.4，最新版展开，中间三版折叠](images/merged.png)
 
 ## 日常怎么用
 
