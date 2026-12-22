@@ -4,21 +4,21 @@
 
 ![GameTodo 主窗口示例，左侧为日常，右侧为周常次数和潜水艇归航时间](images/main.png)
 
-**Windows 10 / 11 · 中文界面 · 本地存档 · v1.0.4**
+**Windows 10 / 11 · 中文界面 · 本地存档 · v1.0.5**
 
-**[下载 Windows 安装包](https://github.com/May7th2U/GameTodo/releases/download/v1.0.4/GameTodo-Setup-1.0.4.exe)** · [查看最新发布页](https://github.com/May7th2U/GameTodo/releases/latest)
+**[下载 Windows 安装包](https://github.com/May7th2U/GameTodo/releases/download/v1.0.5/GameTodo-Setup-1.0.5.exe)** · [查看最新发布页](https://github.com/May7th2U/GameTodo/releases/latest)
 
 第一次打开时列表为空，可按自己玩的游戏和区服添加项目。截图中的游戏仅用于演示。发现新版时，点击一次确认即可下载、验证并安装补丁，完成后自动重新打开。
 
 [安装与使用说明](GUIDE.md) · [更新记录](CHANGELOG.md) · [游戏图标来源](ICONS.md)
 
-## v1.0.4 有哪些变化
+## v1.0.5 有哪些变化
 
-**一键置顶。** 点右上角齿轮旁的图钉，就能让清单留在其他窗口上方。实心表示已置顶，空心表示未置顶。设置会自动保存。
+**副屏晚开也能记住位置。** 开机时如果还没连上副屏，清单会暂时显示在主屏。副屏连上后，清单会回到原位。想换个位置，直接拖动标题栏即可。
 
-**跨版本更新只弹一次。** 即使还在用 v1.0.0，也可以直接升级到 v1.0.4。新版说明默认展开，点下方的版本标题就能看中间几版改了什么。
+**更新提示可以晚点处理。** 从 v1.0.5 起，点击「是」时会再检查一次最新正式版。如果这期间发布了新版，程序会直接下载新版。
 
-![从 v1.0.0 直升 v1.0.4，最新版展开，中间三版折叠](images/merged.png)
+![v1.0.5 更新完成弹窗，包含多屏位置、更新确认和查看历史记录的说明](images/updated.png)
 
 ## 日常怎么用
 
