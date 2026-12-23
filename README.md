@@ -4,20 +4,20 @@
 
 ![GameTodo 主窗口示例，左侧为日常，右侧为周常次数和潜水艇归航时间](images/main.png)
 
-**Windows 10 / 11 · 中文界面 · 本地存档 · v1.0.6**
+**Windows 10 / 11 · 中文界面 · 本地存档 · v1.0.7**
 
-**[下载 Windows 安装包](https://github.com/May7th2U/GameTodo/releases/download/v1.0.6/GameTodo-Setup-1.0.6.exe)** · [查看最新发布页](https://github.com/May7th2U/GameTodo/releases/latest)
+**[下载 Windows 安装包](https://github.com/May7th2U/GameTodo/releases/download/v1.0.7/GameTodo-Setup-1.0.7.exe)** · [查看最新发布页](https://github.com/May7th2U/GameTodo/releases/latest)
 
 第一次打开时列表为空，可按自己玩的游戏和区服添加项目。截图中的游戏仅用于演示。发现新版时，点击一次确认即可下载、验证并安装补丁，完成后自动重新打开。
 
 [安装与使用说明](GUIDE.md) · [更新记录](CHANGELOG.md) · [游戏图标来源](ICONS.md)
 
-## v1.0.6 · 固定窗口位置与保存重试
+## v1.0.7 · 删除与重新添加游戏
 
-- **固定位置**　拖到喜欢的位置后，点击顶栏图钉左侧的小锁。锁上后仍可勾选任务、调整游戏顺序和切换置顶。再次点击解锁，重启后保留选择。
-- **保存重试**　当其他程序短暂占用存档时，GameTodo 会自动重试。若仍无法写入，请关闭占用存档的程序，再次保存并确认进度。
+- **删除当天仍有记录**　保留删除当天及之前的完成时间和未完成状态。停用期间不再列出该游戏的日常，也不计入当天总数。
+- **同区服重新添加**　自动关联原有日志。仍在同一刷新周期内的日常、周常次数和月度兑换会接续之前的进度。不同区服分别记录。
 
-![固定位置后，图钉左侧的小锁闭合](images/locked.png)
+![v1.0.7 更新说明](images/updated.png)
 
 ## 日常怎么用
 
