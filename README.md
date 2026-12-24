@@ -4,20 +4,25 @@
 
 ![GameTodo 主窗口示例，左侧为日常，右侧为周常次数和潜水艇归航时间](images/main.png)
 
-**Windows 10 / 11 · 中文界面 · 本地存档 · v1.0.7**
+**Windows 10 / 11 · 中文界面 · 本地存档 · v1.0.8**
 
-**[下载 Windows 安装包](https://github.com/May7th2U/GameTodo/releases/download/v1.0.7/GameTodo-Setup-1.0.7.exe)** · [查看最新发布页](https://github.com/May7th2U/GameTodo/releases/latest)
+**[下载 Windows 安装包](https://github.com/May7th2U/GameTodo/releases/download/v1.0.8/GameTodo-Setup-1.0.8.exe)** · [查看最新发布页](https://github.com/May7th2U/GameTodo/releases/latest)
 
 第一次打开时列表为空，可按自己玩的游戏和区服添加项目。截图中的游戏仅用于演示。发现新版时，点击一次确认即可下载、验证并安装补丁，完成后自动重新打开。
 
 [安装与使用说明](GUIDE.md) · [更新记录](CHANGELOG.md) · [游戏图标来源](ICONS.md)
 
-## v1.0.7 · 删除与重新添加游戏
+## v1.0.8 · 主列表完整展开
 
-- **删除当天仍有记录**　保留删除当天及之前的完成时间和未完成状态。停用期间不再列出该游戏的日常，也不计入当天总数。
-- **同区服重新添加**　自动关联原有日志。仍在同一刷新周期内的日常、周常次数和月度兑换会接续之前的进度。不同区服分别记录。
+- **主窗口不再滚动**　日常、周常和月度兑换直接展开。添加游戏时窗口随列表增高，放不下时才按屏幕可用高度等比例缩小。滚轮不会移动主列表。
+- **修复多余的分隔线**　只有同时存在未完成和已完成的日常时，两组之间才显示横线。全部完成后，第一项下方不再多出一条线。
 
-![v1.0.7 更新说明](images/updated.png)
+<details>
+<summary>查看 13 项日常全部完成后的窗口</summary>
+
+![13 项日常全部完成，列表完整展开，行间没有多余的分隔线](images/complete.png)
+
+</details>
 
 ## 日常怎么用
 
