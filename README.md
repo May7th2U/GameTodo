@@ -4,25 +4,21 @@
 
 ![GameTodo 主窗口示例，左侧为日常，右侧为周常次数和潜水艇归航时间](images/main.png)
 
-**Windows 10 / 11 · 中文界面 · 本地存档 · v1.0.8**
+**Windows 10 / 11 · 中文界面 · 本地存档 · v1.0.9**
 
-**[下载 Windows 安装包](https://github.com/May7th2U/GameTodo/releases/download/v1.0.8/GameTodo-Setup-1.0.8.exe)** · [查看最新发布页](https://github.com/May7th2U/GameTodo/releases/latest)
+**[下载 Windows 安装包](https://github.com/May7th2U/GameTodo/releases/download/v1.0.9/GameTodo-Setup-1.0.9.exe)** · [查看最新发布页](https://github.com/May7th2U/GameTodo/releases/latest)
 
 第一次打开时列表为空，可按自己玩的游戏和区服添加项目。截图中的游戏仅用于演示。发现新版时，点击一次确认即可下载、验证并安装补丁，完成后自动重新打开。
 
 [安装与使用说明](GUIDE.md) · [更新记录](CHANGELOG.md) · [游戏图标来源](ICONS.md)
 
-## v1.0.8 · 主列表完整展开
+## v1.0.9 · 删除选项与异常恢复
 
-- **主窗口不再滚动**　日常、周常和月度兑换直接展开。添加游戏时窗口随列表增高，放不下时才按屏幕可用高度等比例缩小。滚轮不会移动主列表。
-- **修复多余的分隔线**　只有同时存在未完成和已完成的日常时，两组之间才显示横线。全部完成后，第一项下方不再多出一条线。
+- **只保留已完成日志**　删除游戏时可勾选此项，清理该项目历来的未完成记录。默认仍保留全部日志。
+- **周本进度**　奖励周常和周本分开记录。周本打过一次就会保留次数和完成时间。同一刷新周期内加回同区服的游戏后，可以接着打。
+- **异常恢复**　恢复状态写入失败时会自动重试。守护进程意外退出后，程序会尝试重新启动它。手动退出仍会暂停恢复。
 
-<details>
-<summary>查看 13 项日常全部完成后的窗口</summary>
-
-![13 项日常全部完成，列表完整展开，行间没有多余的分隔线](images/complete.png)
-
-</details>
+![删除游戏的确认窗口，示例中已勾选只保留已完成日志](images/delete.png)
 
 ## 日常怎么用
 
