@@ -15,3 +15,7 @@
 - [重返未来：1999](https://apps.apple.com/cn/app/%E9%87%8D%E8%BF%94%E6%9C%AA%E6%9D%A5-1999/id1611712418?uo=4)
 - [FINAL FANTASY XIV Companion](https://apps.apple.com/us/app/final-fantasy-xiv-companion/id1293636320?uo=4)
 - [ウマ娘 プリティーダービー](https://apps.apple.com/jp/app/%E3%82%A6%E3%83%9E%E5%A8%98-%E3%83%97%E3%83%AA%E3%83%86%E3%82%A3%E3%83%BC%E3%83%80%E3%83%BC%E3%83%93%E3%83%BC/id1325457827?uo=4)
+
+## 主题素材
+
+「终末视界」和「末光蝶影」的入场画面与光蝶素材取自《崩坏：星穹铁道》的个人游戏录屏，经裁剪、静音和界面适配后使用。相关游戏画面及角色的权利归原权利人所有。GameTodo 为独立的非官方工具。
