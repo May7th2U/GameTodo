@@ -1,4 +1,4 @@
-# 游戏图标来源
+# 游戏图标与主题素材来源
 
 以下链接指向对应的 App Store 页面。相关游戏名称、商标及图标归各自权利人所有。GameTodo 是独立的非官方工具。
 
@@ -11,6 +11,9 @@
 - [明日方舟](https://apps.apple.com/cn/app/%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F/id1454663939?uo=4)
 - [闪耀！优俊少女](https://apps.apple.com/cn/app/%E9%97%AA%E8%80%80-%E4%BC%98%E4%BF%8A%E5%B0%91%E5%A5%B3/id1544031895?uo=4)
 - [星布谷地](https://apps.apple.com/cn/app/%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0/id6776623426?uo=4)
+- [阴阳师](https://apps.apple.com/cn/app/%E9%98%B4%E9%98%B3%E5%B8%88/id895670960?uo=4)
+- [以闪亮之名](https://apps.apple.com/cn/app/%E4%BB%A5%E9%97%AA%E4%BA%AE%E4%B9%8B%E5%90%8D/id1552333447?uo=4)
+- [小花仙：拉贝尔之约](https://apps.apple.com/cn/app/%E5%B0%8F%E8%8A%B1%E4%BB%99-%E6%8B%89%E8%B4%9D%E5%B0%94%E4%B9%8B%E7%BA%A6/id6754075491?uo=4)
 - [原神](https://apps.apple.com/cn/app/%E5%8E%9F%E7%A5%9E/id1467190251?uo=4)
 - [重返未来：1999](https://apps.apple.com/cn/app/%E9%87%8D%E8%BF%94%E6%9C%AA%E6%9D%A5-1999/id1611712418?uo=4)
 - [FINAL FANTASY XIV Companion](https://apps.apple.com/us/app/final-fantasy-xiv-companion/id1293636320?uo=4)
@@ -18,4 +21,8 @@
 
 ## 主题素材
 
-「终末视界」和「末光蝶影」的入场画面与光蝶素材取自《崩坏：星穹铁道》的个人游戏录屏，经裁剪、静音和界面适配后使用。无名裂隙动态背景与唱片图标取自同一游戏的个人录屏，金眼黑猫来自游戏截图。相关游戏画面及角色的权利归原权利人所有。GameTodo 为独立的非官方工具。
+「终末视界」和「末光蝶影」的入场画面与光蝶素材取自《崩坏：星穹铁道》的个人游戏录屏，经裁剪、静音和界面适配后使用。无名裂隙动态背景与唱片图标取自同一游戏的个人录屏，金眼黑猫来自游戏截图。
+
+「终末视界」的倒转表盘、「末光蝶影」的飞蝶与青焰完成动效，使用了《崩坏：星穹铁道》[无名底片 PV「终点站：第 1 场」](https://www.bilibili.com/video/BV19ECLztELy/) 的无声画面片段，经裁剪并适配清单尺寸。
+
+相关游戏画面及角色的权利归原权利人所有。GameTodo 为独立的非官方工具。
